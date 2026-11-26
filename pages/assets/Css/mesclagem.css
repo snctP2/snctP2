@@ -15224,6 +15224,19 @@ a.nav-link:hover {
   object-fit: contain;
 }
 
+.arquivo a.documento-indisponivel {
+  background-color: #b6b6b6;
+  cursor: default;
+  text-decoration: none;
+}
+
+.arquivo .mensagem-em-breve {
+  color: #333;
+  font-size: 0.95rem;
+  font-weight: 700;
+  text-align: center;
+}
+
 @media (max-width: 768px) {
   .submit-item {
     flex-direction: column;

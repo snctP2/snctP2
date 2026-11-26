@@ -14,11 +14,11 @@ const LOCAL_SUBMISSION_DATA = {
         template: 'pages/assets/documents/eventos/submissao/submissao_2025_banner_template.pptx'
     },
     'submissao_2026.json': {
-        date: '2026-11-13',
+        date: '2026-11-26',
         descricao: 'Os autores interessados em apresentar trabalhos na Semana Nacional de Ciência e Tecnologia (SNCT) 2026 poderão submeter seus resumos simples no período da edição, conforme edital oficial. Acompanhe os prazos e normas no regulamento disponível no site e nas redes sociais da organização.',
-        regulamento: 'pages/assets/documents/eventos/submissao/submissao_2025_regulamento.docx',
-        modelo: 'pages/assets/documents/eventos/submissao/submissao_2025_modelo_resumo.docx',
-        template: 'pages/assets/documents/eventos/submissao/submissao_2025_banner_template.pptx'
+        regulamento: 'pages/assets/documents/eventos/submissao/Edital de submissao assinado.pdf',
+        modelo: '',
+        template: ''
     }
 };
 
@@ -29,6 +29,37 @@ function getAnoSubmissao() {
 
 function getLocalSubmissionData(file) {
     return LOCAL_SUBMISSION_DATA[file] || null;
+}
+
+function configureDocumentLink(id, file, label, icon) {
+    const link = document.getElementById(id);
+    if (!link) return;
+
+    const container = link.closest('.arquivo');
+    const heading = container?.querySelector('h5');
+
+    if (file) {
+        link.classList.remove('documento-indisponivel');
+        link.removeAttribute('aria-disabled');
+        link.removeAttribute('tabindex');
+        link.href = file;
+        link.download = file.split('/').pop();
+        link.setAttribute('aria-label', `Baixar ${label}`);
+        link.title = `Baixar ${label}`;
+        link.innerHTML = `<img src="${icon}" alt="${label}">`;
+        if (heading) heading.textContent = `${label} abaixo`;
+        return;
+    }
+
+    link.removeAttribute('href');
+    link.removeAttribute('download');
+    link.classList.add('documento-indisponivel');
+    link.setAttribute('aria-disabled', 'true');
+    link.setAttribute('tabindex', '-1');
+    link.setAttribute('aria-label', `${label}: em breve`);
+    link.title = 'Em breve';
+    link.innerHTML = '<span class="mensagem-em-breve">Em breve</span>';
+    if (heading) heading.textContent = 'Em breve';
 }
 
 document.addEventListener('DOMContentLoaded', async () => {
@@ -63,9 +94,24 @@ document.addEventListener('DOMContentLoaded', async () => {
         if (!d) throw new Error('Nenhum arquivo de submissão encontrado.');
 
         document.getElementById('descricao').innerHTML = d.descricao || '';
-        document.getElementById('regulamento').href = d.regulamento || '#';
-        document.getElementById('modelo').href = d.modelo || '#';
-        document.getElementById('template').href = d.template || '#';
+        configureDocumentLink(
+            'regulamento',
+            d.regulamento,
+            'Regulamento',
+            'pages/assets/images/geral/pdf_icon.png'
+        );
+        configureDocumentLink(
+            'modelo',
+            d.modelo,
+            'Modelo do resumo',
+            'pages/assets/images/geral/document_icon.png'
+        );
+        configureDocumentLink(
+            'template',
+            d.template,
+            'Template do banner',
+            'pages/assets/images/geral/pptx_icon.png'
+        );
         const $date = document.getElementById('date');
         if ($date && d.date) $date.textContent = 'Data Limite: ' + d.date;
     } catch (e) {
