@@ -1,22 +1,42 @@
 const DATA = 'pages/assets/data/';
+const INSCRIPTION_FORM_URL = 'https://forms.gle/4qTwrdp9AxSVi6mm8';
+const INSCRIPTION_START = new Date('2027-01-04T00:00:00-03:00');
+const INSCRIPTION_END = new Date('2027-01-26T00:00:00-03:00');
 
 const LOCAL_FALLBACK_DATA = {
-    'ficto.json': {
+    'ficto_2.json': {
+        descricao: 'Inscrições dos projetos 04/01 a 25/01/2027',
         documentos: [
             {
                 title: 'Edital',
-                descricao: 'Venha participar do FICTO 2025, confira as regras logo abaixo no edital.',
-                edital: 'pages/assets/documents/eventos/ficto_2025/ficto_2025_edital.pdf'
-            },
-            {
-                title: 'Lista de trabalhos inscritos',
-                descricao: 'Lista de trabalhos inscritos do FICTO 2025.',
-                edital: 'pages/assets/documents/eventos/ficto_2025/ficto_2025_lista_trabalhos.pdf'
+                descricao: 'Confira as regras do 2ºFICTO no edital.',
+                caminho: 'pages/assets/documents/eventos/ficto/Edital finalizado.pdf'
             },
             {
                 title: 'Template do banner - FICTO',
-                descricao: 'Template do banner do FICTO 2025.',
-                edital: 'pages/assets/documents/eventos/ficto_2025/ficto_2025_banner_template.pptx'
+                descricao: 'Template do banner do 2ºFICTO.',
+                caminho: 'pages/assets/documents/eventos/ficto/TEMPLATE - II FICTO.docx'
+            }
+        ],
+        trabalhos: [
+        ]
+    },
+    'ficto_1.json': {
+        documentos: [
+            {
+                title: 'Edital',
+                descricao: 'Edital FICTO.',
+                caminho: "Expirado"
+            },
+            {
+                title: 'Modelo de resumo - FICTO',
+                descricao: 'Modelo de resumo - FICTO.',
+                caminho: "Expirado"
+            },
+            {
+                title: 'Template do banner - FICTO',
+                descricao: 'Template do banner do FICTO.',
+                caminho: "Expirado"
             }
         ],
         trabalhos: [
@@ -66,43 +86,99 @@ async function getJSON(file) {
     }
 }
 
-function getPageYear() {
+function getPageEdition() {
     const params = new URLSearchParams(window.location.search);
-    const fromQuery = params.get('ano');
-    if (fromQuery) return Number(fromQuery);
+    const edition = params.get('edicao');
+    if (edition) return Number(edition);
 
-    const match = window.location.pathname.match(/ficto(\d{4})(?:\.html)?$/i);
-    return match ? Number(match[1]) : 2026;
+    return 2;
+}
+
+function getEditionDataFile() {
+    return getPageEdition() === 1 ? 'ficto_1.json' : 'ficto_2.json';
+}
+
+function configureFictoDocument(row, doc) {
+    const link = row.querySelector('a');
+    const heading = row.querySelector('h5');
+
+    if (doc.caminho === 'Expirado') {
+        link.removeAttribute('href');
+        link.removeAttribute('download');
+        link.classList.add('documento-indisponivel');
+        link.setAttribute('aria-disabled', 'true');
+        link.setAttribute('tabindex', '-1');
+        link.setAttribute('aria-label', `${doc.title || 'Documento'}:`);
+        link.title = 'Expirado';
+        link.innerHTML = '<span class="mensagem-indisponivel">Expirado</span>';
+        if (heading) heading.textContent = '';
+        return;
+    }
+
+    if (doc.caminho) {
+        link.href = doc.caminho;
+        link.download = doc.caminho.split('/').pop();
+        link.setAttribute('aria-label', `Baixar ${doc.title || 'documento'}`);
+        link.title = `Baixar ${doc.title || 'documento'}`;
+        link.innerHTML = '<img src="pages/assets/images/geral/pdf_icon.png" alt="Ícone de documento" class="ficto-img">';
+        if (heading) heading.textContent = 'Baixar arquivo';
+        return;
+    }
+
+    link.removeAttribute('href');
+    link.removeAttribute('download');
+    link.classList.add('documento-indisponivel');
+    link.setAttribute('aria-disabled', 'true');
+    link.setAttribute('tabindex', '-1');
+    link.setAttribute('aria-label', `${doc.title || 'Documento'}: em breve`);
+    link.title = 'Em breve';
+    link.innerHTML = '<span class="mensagem-em-breve">Em breve</span>';
+    if (heading) heading.textContent = 'Em breve';
+}
+
+function configureInscriptionButton(edition) {
+    const button = document.getElementById('btnInscricao');
+    if (!button || edition !== 2) return;
+
+    button.hidden = false;
+    const now = Date.now();
+    if (now < INSCRIPTION_START.getTime() || now >= INSCRIPTION_END.getTime()) return;
+
+    button.disabled = false;
+    button.addEventListener('click', () => {
+        window.location.assign(INSCRIPTION_FORM_URL);
+    });
 }
 
 async function loadInfo() {
     try {
-        const ficto = await getJSON('ficto.json');
+        const ficto = await getJSON(getEditionDataFile());
 
         const $desc = document.getElementById('descricao');
         const $docs = document.getElementById('ficto-docs-container');
         $desc.innerHTML = '';
         $docs.innerHTML = '';
 
+        if (ficto.descricao) {
+            $desc.insertAdjacentHTML('beforeend', `<h5>${ficto.descricao}</h5>`);
+        }
+
         (ficto.documentos || []).forEach(doc => {
             if (doc.descricao) {
-                $desc.insertAdjacentHTML('beforeend', `<p>${doc.descricao}</p>`);
+                $desc.insertAdjacentHTML('beforeend', `<h5>${doc.descricao}</h5>`);
             }
 
-            if (doc.edital) {
-                const row = document.createElement('div');
-                row.className = 'submit-item ficto-doc-row';
-                row.innerHTML = `
-                    <h2>${doc.title || 'Documento'}</h2>
-                    <div class="arquivo ficto-doc-card">
-                        <h5>Baixar arquivo</h5>
-                        <a href="${doc.edital}" download="${doc.edital.split('/').pop()}" aria-label="Baixar ${doc.title || 'documento'}">
-                            <img src="pages/assets/images/geral/pdf_icon.png" alt="Ícone de documento" class="ficto-img">
-                        </a>
-                    </div>
-                `;
-                $docs.appendChild(row);
-            }
+            const row = document.createElement('div');
+            row.className = 'submit-item ficto-doc-row';
+            row.innerHTML = `
+                <h2>${doc.title || 'Documento'}</h2>
+                <div class="arquivo ficto-doc-card">
+                    <h5>Baixar arquivo</h5>
+                    <a href="#" aria-label="Documento"></a>
+                </div>
+            `;
+            configureFictoDocument(row, doc);
+            $docs.appendChild(row);
         });
     } catch (e) {
         console.error('Erro ao carregar dados da FICTO:', e);
@@ -111,14 +187,26 @@ async function loadInfo() {
 
 async function loadCarousel(key, innerId, indicatorsId, carouselId) {
     try {
-        const data = await getJSON('ficto.json');
-        const images = (data[key] || []).slice().sort((a, b) => a.posicao - b.posicao);
+        const data = await getJSON(getEditionDataFile());
+        const images = (data[key] || [])
+            .filter(image => image.caminho)
+            .slice()
+            .sort((a, b) => a.posicao - b.posicao);
         const inner = document.getElementById(innerId);
         const indicators = document.getElementById(indicatorsId);
         if (!inner || !indicators) return;
 
         inner.innerHTML = '';
         indicators.innerHTML = '';
+
+        const section = document.getElementById(
+            key === 'trabalhos' ? 'secaoTrabalhos' : 'secaoImagensEvento'
+        );
+        if (!images.length) {
+            if (section) section.hidden = true;
+            return;
+        }
+        if (section) section.hidden = false;
 
         images.forEach((img, i) => {
             inner.insertAdjacentHTML('beforeend',
@@ -137,11 +225,13 @@ async function loadCarousel(key, innerId, indicatorsId, carouselId) {
 }
 
 document.addEventListener('DOMContentLoaded', () => {
-    const year = getPageYear();
+    const edition = getPageEdition();
+    const titleText = `${edition}º FICTO`;
     const title = document.querySelector('.ficto-main h1');
-    if (title) title.textContent = `FICTO ${year}`;
-    document.title = `FICTO ${year}`;
+    if (title) title.textContent = titleText;
+    document.title = titleText;
 
+    configureInscriptionButton(edition);
     loadInfo();
     loadCarousel('trabalhos', 'innerTrabalhos', 'indicatorsTrabalhos', 'carouselTrabalhos');
     loadCarousel('bonelle', 'innerFicto', 'indicatorsFicto', 'carouselFicto');

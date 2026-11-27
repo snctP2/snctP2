@@ -37,7 +37,7 @@
     <nav class="navbar navbar-expand-lg">
         <div class="container-fluid bg-body-tertiary" id="nav-bar">
           <a class="navbar-brand" href="index.html">
-            <img src="pages/assets/images/geral/snct_logo_branca.png" width="250" height="100">
+            <img src="pages/assets/images/geral/snct_logo_branca.png" width="200" height="75">
           </a>
           
           <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
@@ -53,12 +53,9 @@
                     FICTO
                   </a>
                   <ul class="dropdown-menu custom-nav-dropdown">
-                    <li><a class="dropdown-item disabled" href="ficto.html?ano=2026">FICTO 2026</a></li>
-                    <li><a class="dropdown-item" href="ficto.html?ano=2025">FICTO 2025</a></li>
+                    <li><a class="dropdown-item" href="ficto.html?edicao=2">2º FICTO</a></li>
+                    <li><a class="dropdown-item" href="ficto.html?edicao=1">1º FICTO</a></li>
                   </ul>
-              </li>
-              <li class="nav-item">
-                  <a class="nav-link disabled" href="submissao.html?ano=2026">Submissão de Projetos 2026</a>
               </li>
               <li class="nav-item dropdown">
                   <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
@@ -88,11 +85,13 @@
   </header>
 
   <main class="ficto-main">
-    <h1 class="text-uppercase mb-5">ficto 2025</h1>
-    <h6 id="descricao" class="text-capitalize"></h6>
-    <!-- <p id="date" style="color: red;"></p> -->
+    <h1 class="text-uppercase mb-5">2º FICTO</h1>
+    <h6 id="descricao" class="text-capitalize "></h6>
+    <button id="btnInscricao" class="btn-purple btn-index mb-4" type="button" hidden disabled>
+        Inscrições em breve
+    </button>
     <div class="ficto-docs-container" id="ficto-docs-container"></div>
-    <section class="d-flex flex-column">
+    <section id="secaoTrabalhos" class="d-flex flex-column" hidden>
         <h2 class="text-capitalize mt-5">lista de trabalhos inscritos</h2>
         <div id="carouselTrabalhos" class="carousel slide shadow-sm rounded px-2">
             <div class="carousel-indicators" id="indicatorsTrabalhos"></div>
@@ -106,7 +105,7 @@
         </div>
     </section>
 
-    <section class="d-flex flex-column mt-5">
+    <section id="secaoImagensEvento" class="d-flex flex-column mt-5" hidden>
         <div id="carouselFicto" class="carousel slide shadow-sm rounded px-2">
             <div class="carousel-indicators" id="indicatorsFicto"></div>
             <div class="carousel-inner" id="innerFicto"></div>

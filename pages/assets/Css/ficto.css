@@ -73,6 +73,10 @@
     width: 100%;
 }
 
+.ficto-main section[hidden] {
+    display: none !important;
+}
+
 .carousel {
     border-radius: 22px;
     overflow: hidden;
