@@ -226,8 +226,10 @@ async function loadCarousel(key, innerId, indicatorsId, carouselId) {
 
 document.addEventListener('DOMContentLoaded', () => {
     const edition = getPageEdition();
+    const main = document.querySelector('.ficto-main');
     const titleText = `${edition}º FICTO`;
     const title = document.querySelector('.ficto-main h1');
+    if (main) main.classList.add(`ficto-main--edition-${edition}`);
     if (title) title.textContent = titleText;
     document.title = titleText;
 

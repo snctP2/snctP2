@@ -149,6 +149,31 @@ footer {
         padding-right: 1rem;
     }
 
+    .ficto-main--edition-1 #carouselTrabalhos {
+        position: relative;
+        left: 0.5rem;
+        width: calc(100% - 0.5rem);
+        min-width: 0;
+        max-width: none;
+        margin-left: 0;
+        margin-right: 0;
+        height: auto;
+        max-height: none;
+        padding-top: 0;
+        padding-bottom: 0;
+    }
+
+    .ficto-main--edition-1 #innerTrabalhos {
+        width: 100%;
+    }
+
+    .ficto-main--edition-1 #innerTrabalhos .carousel-item img {
+        width: 100%;
+        height: auto;
+        max-height: none;
+        object-fit: contain;
+    }
+
     .ficto-doc-row {
         flex-direction: column;
         align-items: flex-start;
