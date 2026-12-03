@@ -8,13 +8,13 @@ const LOCAL_FALLBACK_DATA = {
         descricao: 'Inscrições dos projetos 04/01 a 25/01/2027',
         documentos: [
             {
-                title: 'Edital',
+                title: 'Edital - FICTO',
                 descricao: 'Confira as regras do 2ºFICTO no edital.',
                 caminho: 'pages/assets/documents/eventos/ficto/Edital finalizado.pdf'
             },
             {
-                title: 'Template do banner - FICTO',
-                descricao: 'Template do banner do 2ºFICTO.',
+                title: 'Modelo do Resumo - FICTO',
+                descricao: 'Modelo do resumo do 2ºFICTO.',
                 caminho: 'pages/assets/documents/eventos/ficto/TEMPLATE - II FICTO.docx'
             }
         ],
@@ -24,12 +24,12 @@ const LOCAL_FALLBACK_DATA = {
     'ficto_1.json': {
         documentos: [
             {
-                title: 'Edital',
+                title: 'Edital - FICTO',
                 descricao: 'Edital FICTO.',
                 caminho: "Expirado"
             },
             {
-                title: 'Modelo de resumo - FICTO',
+                title: 'Modelo do Resumo - FICTO',
                 descricao: 'Modelo de resumo - FICTO.',
                 caminho: "Expirado"
             },
