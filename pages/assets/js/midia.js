@@ -16,6 +16,10 @@ function getEventMediaDirectory(event) {
   if (data === '2025-02-11' || tema.includes('7 cidades')) return `${MEDIA_DIR}parque_7_cidades_11_02_2025/`;
   if (data === '2025-11-27' || tema.includes('auditorio')) return `${MEDIA_DIR}ficto_auditorio_27_11_2025/`;
   if (tema.includes('ficto') || tema.includes('trabalho')) return `${MEDIA_DIR}ficto_praca_2025/`;
+  if (data === '2026-11-26' && tema.includes('gts')) return `${MEDIA_DIR}ciencia_delas_gts_26_11_2026/`;
+  if (data === '2026-11-26' || tema.includes('ciências delas') || tema.includes('ciencias delas')) return `${MEDIA_DIR}ciencias_delas_26_11_2026/`;
+  if (data === '2026-12-03' || tema.includes('tertuliano brandão') || tema.includes('tertuliano brandao')) return `${MEDIA_DIR}escola_tertuliano_brandao_filho_03_12_2026/`;
+  if (data === '2026-12-04' || tema.includes('solon brandão') || tema.includes('solon brandao')) return `${MEDIA_DIR}escola_solon_brandao_04_12_2026/`;
 
   return '';
 }
@@ -42,7 +46,11 @@ function buildMediaCandidates(rawUrl, eventDir = '') {
     `${MEDIA_DIR}milton_brandao_14_11_2024/`,
     `${MEDIA_DIR}nazare_16_10_24/`,
     `${MEDIA_DIR}parque_7_cidades_11_02_2025/`,
-    `${MEDIA_DIR}snct_praca_2024/`
+    `${MEDIA_DIR}snct_praca_2024/`,
+    `${MEDIA_DIR}ciencias_delas_26_11_2026/`,
+    `${MEDIA_DIR}ciencia_delas_gts_26_11_2026/`,
+    `${MEDIA_DIR}escola_solon_brandao_04_12_2026/`,
+    `${MEDIA_DIR}escola_tertuliano_brandao_filho_03_12_2026/`
   ];
 
   fallbackDirs.forEach(dir => candidates.add(`${dir}${basename}`));
