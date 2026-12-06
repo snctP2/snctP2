@@ -78,7 +78,7 @@
           "tipo": "foto",
           "url": "midia_006.jpeg"
         },
-         {
+        {
           "tipo": "foto",
           "url": "midia_007.jpeg"
         },
@@ -435,6 +435,846 @@
         {
           "tipo": "foto",
           "url": "snct_auditorio_19.jpeg"
+        }
+      ]
+    },
+    {
+      "data_evento": "2026-11-26",
+      "tema": "Ciências Delas",
+      "midias": [
+        {
+          "tipo": "foto",
+          "url": "cinema_01.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "cinema_02.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "cinema_03.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "cinema_04.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "cinema_05.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "cinema_06.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "cinema_07.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_1701.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_1711.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_1712.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_1724.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_1725.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_1726.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_1729.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_1732.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_1736.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_1739.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_1744.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_1745.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_1749.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_1752.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_1755.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_1761.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_1764.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_1767.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_1779.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_1784.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_1786.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_1788.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_1796.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_1799.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_1801.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_1802.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_1808.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_1809.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_1815.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_1817.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_1821.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_1827.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_1830.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_1832.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_1838.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_1841.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_1846.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_1847.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_1850.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_1852.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_1856.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_1858.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_1859.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_1861.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_1865.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_1877.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_1878.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_1888.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_1897.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_1901.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "katherine_johnson_01.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "katherine_johnson_02.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "katherine_johnson_03.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "katherine_johnson_04.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "katherine_johnson_05.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "katherine_johnson_06.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "maria_penha_01.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "maria_penha_02.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "maria_penha_03.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "maria_penha_04.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "maria_penha_05.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "maria_penha_06.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "maria_penha_07.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "maria_penha_08.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "maria_penha_09.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "maria_penha_10.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "maria_penha_11.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "maria_penha_12.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "medalhas.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "quadros_01.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "quadros_02.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "quadros_03.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "quadros_04.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "serra_capivara_01.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "serra_capivara_02.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "serra_capivara_03.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "serra_capivara_04.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "serra_capivara_05.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "serra_capivara_06.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "serra_capivara_07.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "serra_capivara_08.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "serra_capivara_09.jpg"
+        }
+      ]
+    },
+    {
+      "data_evento": "2026-11-26",
+      "tema": "Ciências Delas GTS",
+      "midias": [
+        {
+          "tipo": "foto",
+          "url": "IMG_2086.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2100.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2104.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2105.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2110.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2111.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2112.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2116.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2119.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2121.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2125.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2126.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2128.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2129.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2130.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2132.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2134.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2135.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2143.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2153.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2164.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2170.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2171.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2176.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2178.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2179.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2180.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2181.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2185.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2189.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2193.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2194.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2200.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2201.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2203.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2215.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2216.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2224.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2225.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2228.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2229.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2231.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2232.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2233.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2234.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2236.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2237.jpg"
+        }
+      ]
+    },
+    {
+      "data_evento": "2026-12-03",
+      "tema": "Escola Tertuliano Brandão Filho",
+      "midias": [
+        {
+          "tipo": "foto",
+          "url": "IMG_2591.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2592.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2594.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2599.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2605.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2607.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2627.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2629.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2632.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2634.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2635.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2638.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2640.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2644.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2656.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2660.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2661.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2663.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2667.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2668.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2671.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2674.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2675.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2680.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2681.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2696.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2700.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2702.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2721.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2724.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2729.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2730.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2731.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2732.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2734.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2740.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2741.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2742.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2745.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2746.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2747.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2748.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2749.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2750.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2751.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2772.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2777.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2782.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2791.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2797.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2800.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2801.jpg"
+        },
+        {
+          "tipo": "video",
+          "url": "IMG_2728.mp4"
+        }
+      ]
+    },
+    {
+      "data_evento": "2026-12-04",
+      "tema": "Escola Solon Brandão",
+      "midias": [
+        {
+          "tipo": "foto",
+          "url": "IMG_2855.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2856.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2865.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2872.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2882.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2887.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2894.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2904.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2914.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2922.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2941.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2948.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2966.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2971.jpg"
+        },
+        {
+          "tipo": "foto",
+          "url": "IMG_2980.jpg"
         }
       ]
     }
